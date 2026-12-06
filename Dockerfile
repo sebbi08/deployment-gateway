@@ -22,11 +22,11 @@ RUN CGO_ENABLED=0 go build -trimpath -ldflags "-s -w -X main.version=${VERSION}"
 # release's docker-compose-linux-<arch>.sha256 files.
 FROM scratch AS compose-amd64
 ARG COMPOSE_VERSION
-ADD --chmod=0755 --checksum=sha256:b8840f5008c447f41fce0a57ae3adeab42c89b1eb6e6012524bcabbfb4ffbaf6 https://github.com/docker/compose/releases/download/${COMPOSE_VERSION}/docker-compose-linux-x86_64 /docker-compose
+ADD --chmod=0755 --checksum=sha256:cf2713394ca63900da5d00e0be12045634cea93a504e1ab2f2ae24eed7f2d359 https://github.com/docker/compose/releases/download/${COMPOSE_VERSION}/docker-compose-linux-x86_64 /docker-compose
 
 FROM scratch AS compose-arm64
 ARG COMPOSE_VERSION
-ADD --chmod=0755 --checksum=sha256:1a9c918b2fb49b9c87f0018c64b5abd0d30715155e98dc939779fbaee6c414d3 https://github.com/docker/compose/releases/download/${COMPOSE_VERSION}/docker-compose-linux-aarch64 /docker-compose
+ADD --chmod=0755 --checksum=sha256:e169103deb35aa6633a78eca0a2a0658275d573dd689a33c839c71badfa00cce https://github.com/docker/compose/releases/download/${COMPOSE_VERSION}/docker-compose-linux-aarch64 /docker-compose
 
 FROM compose-${TARGETARCH} AS compose
 
