@@ -10,10 +10,10 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@mantine/core": "9.9.1",
-    "@mantine/form": "9.9.1",
-    "@mantine/hooks": "9.9.1",
-    "@mantine/notifications": "9.9.1",
+    "@mantine/core": "9.9.2",
+    "@mantine/form": "9.9.2",
+    "@mantine/hooks": "9.9.2",
+    "@mantine/notifications": "9.9.2",
     "@tanstack/react-query": "5.108.9",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -32,7 +32,7 @@
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "7.0.1",
     "typescript": "7.1.2",
-    "vite": "8.4.5",
+    "vite": "8.4.6",
     "vitest": "5.1.2"
   }
 }
